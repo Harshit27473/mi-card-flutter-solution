@@ -1,0 +1,8 @@
+[versions]
+
+[libraries]
+
+[plugins]
+androidApplication = { id = "com.android.application", version.ref = "8.2.0" }
+kotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "1.9.22" }
+flutter = { id = "dev.flutter.flutter-gradle-plugin", version.ref = "1.0.0" }
